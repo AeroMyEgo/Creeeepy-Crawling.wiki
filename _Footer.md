@@ -1,3 +1,3 @@
 Just keep crawling,
-Just keep crawling,
-Just keep crawling, crawling, crawling!
+just keep crawling,
+just keep crawling, crawling, crawling!
