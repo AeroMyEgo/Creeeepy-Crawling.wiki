@@ -1,0 +1,1 @@
+I have never and do not condone the usage of this software in any way that is not for test purposes inside a closed network. I am not at fault for any legal trouble caused by this software.
